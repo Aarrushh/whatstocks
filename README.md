@@ -1,19 +1,31 @@
 # whatstocks
 
-A personal news and portfolio tracker for geopolitics. Each morning it reads
+**Is the world adopting AI fast enough to pay back what's being spent on it? And how much of your money rides on the answer?**
+
+If you own a world index fund, you're already in this bet. On 9 November 2026, about 15.6% of the world index sat in the AI build-out, and the name of the fund doesn't tell you that. (That's by whatstocks' own map, which counts the big cloud companies as half.) I built whatstocks to show what you really own, what the news means for it, and whether the AI spending is paying off.
+
+![The bet page: what the AI build-out needs back each year against what end users pay, with the regime, the three readouts and the sliders](docs/images/bet.png)
+
+**What it found, with figures up to 8 November 2026:**
+
+- Over the last year, end users paid about **18%** of what the AI build-out needs to earn back (somewhere between 10% and 28%).
+- whatstocks calls that **"Straining"**: some warning signs are on, but none of the four crash paths it watches has gone red.
+- If AI use keeps growing fast, its projection has the money earned back by the end of 2030. That rests on the growth lasting, and you can change the assumptions yourself.
+
+**What isn't true yet:**
+
+- It's an early version (v0.4), so expect rough edges.
+- Several figures behind the bet page are still estimates. Each one is graded on the page.
+- It can't tell you if or when a crash will come, and it never tells you what to buy or sell.
+
+## What it does
+
+whatstocks is a personal news and portfolio tracker. Each morning it reads
 the world's news against what you own, and shows how events reach your money:
 which themes and regions you are exposed to, how that compares with a world
 index fund, and how a conflict would ripple through your holdings. You can
 also write down what you think will happen, and it keeps score of your calls
 over time.
-
-New in v0.4: [Will the bet pay off?](#will-the-bet-pay-off), a page on the
-AI build-out. It sets what the build-out needs to earn back each year
-against what end users actually pay for AI, tracks four ways it could
-crash, and shows how much of your money each one would reach.
-
-It helps you understand the world and your own relationship with it. It never
-tells you what to buy or sell.
 
 ![The Overview page: your mix against the world index and the Nasdaq-100, the morning brief, and your sectors against the sector average](docs/images/overview.png)
 
@@ -24,8 +36,8 @@ no server and no account, and your amounts never leave your computer (see
 
 > **Status: early (v0.4).** The whole pipeline, the eight-page dashboard,
 > conflict scans and "Will the bet pay off?" run on the demo user, and the
-> tests pass offline. Expect rough edges. The design is in
-> [docs/SPEC.md](docs/SPEC.md), and the page's design in
+> tests pass offline. New in v0.4: [Will the bet pay off?](#will-the-bet-pay-off)
+> The design is in [docs/SPEC.md](docs/SPEC.md), and the page's design in
 > [docs/DASHBOARD.md](docs/DASHBOARD.md).
 
 ## What you see each morning
@@ -116,9 +128,8 @@ page puts two curves on one chart: what end users must pay for AI each year
 for the build-out to earn back its cost, and what they actually pay, in
 tiers from the most solid (paying customers) to the least (investor money
 paying for compute). The bet pays off if the second catches the first
-before the GPUs bought in 2024 to 2026 are written off.
-
-![The bet page: what the AI build-out needs back each year against what end users pay, with the regime, the three readouts and the sliders](docs/images/bet.png)
+before the GPUs bought in 2024 to 2026 are written off. The picture at the
+top of this page shows it.
 
 Sliders change the assumptions (GPU life, cost of capital, how fast prices
 fall), and every piece of both curves can be switched off to see what it
