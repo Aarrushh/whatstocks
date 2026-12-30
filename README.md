@@ -1,18 +1,41 @@
-# whatstocks
+# WhatStocks
 
-**Is the world adopting AI fast enough to pay back what's being spent on it? And how much of your money rides on the answer?**
+**See what you really own, what the news means for it, and whether the money going into AI will pay off.**
 
-If you own a world index fund, you're already in this bet. On 9 November 2026, about 15.6% of the world index sat in the AI build-out, and the name of the fund doesn't tell you that. (That's by whatstocks' own map, which counts the big cloud companies as half.) I built whatstocks to show what you really own, what the news means for it, and whether the AI spending is paying off.
+Markets, AI adoption · Founder and sole developer · March to November 2026 · Early version (v0.4)
+
+## The idea
+
+If you own a world index fund, you probably think your money is spread across the whole world. On 9 November 2026, about 15.6% of it was riding on AI, and the name of the fund doesn't tell you that. (That's by WhatStocks' own map, which counts the big cloud companies as half.)
+
+Companies are spending huge amounts on building AI. It only pays off if people start using it, and paying for it, fast enough. If they don't, your fund could fall too, even if you never chose to invest in AI.
+
+So I built WhatStocks to answer three questions:
+
+- What do I really own, once I look inside my funds?
+- What does today's news mean for it?
+- Is AI being adopted fast enough to pay back what's being spent on it?
+
+It runs on your own computer, with Claude Code or any other AI coding agent. There's no account, and your amounts never leave your computer (see [What leaves your computer](#what-leaves-your-computer)).
+
+![The Overview page: your mix against the world index and the Nasdaq-100, the morning brief, and your sectors against the sector average](docs/images/overview.png)
+
+## What I did
+
+- Built a private portfolio dashboard that compares your investments with the world index and each sector's average, and picks out the daily news that affects what you own; used regularly by me and one other investor
+- Modelled whether AI is being adopted fast enough to pay back what's spent on it; found users paid about 18% of what's needed, with about 15.6% of a world index fund riding on AI
+
+## What it found
+
+With figures up to 8 November 2026:
 
 ![The bet page: what the AI build-out needs back each year against what end users pay, with the regime, the three readouts and the sliders](docs/images/bet.png)
-
-**What it found, with figures up to 8 November 2026:**
 
 - Over the last year, end users paid about **18%** of what the AI build-out needs to earn back (somewhere between 10% and 28%).
 - whatstocks calls that **"Straining"**: some warning signs are on, but none of the four crash paths it watches has gone red.
 - If AI use keeps growing fast, its projection has the money earned back by the end of 2030. That rests on the growth lasting, and you can change the assumptions yourself.
 
-**What isn't true yet:**
+## What isn't true yet
 
 - It's an early version (v0.4), so expect rough edges.
 - Several figures behind the bet page are still estimates. Each one is graded on the page.
@@ -26,13 +49,6 @@ which themes and regions you are exposed to, how that compares with a world
 index fund, and how a conflict would ripple through your holdings. You can
 also write down what you think will happen, and it keeps score of your calls
 over time.
-
-![The Overview page: your mix against the world index and the Nasdaq-100, the morning brief, and your sectors against the sector average](docs/images/overview.png)
-
-Your own AI assistant (Claude Code, or any other AI coding agent) runs it
-on your own machine. There is
-no server and no account, and your amounts never leave your computer (see
-[What leaves your computer](#what-leaves-your-computer)).
 
 > **Status: early (v0.4).** The whole pipeline, the eight-page dashboard,
 > conflict scans and "Will the bet pay off?" run on the demo user, and the
